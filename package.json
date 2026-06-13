@@ -1,0 +1,14 @@
+{
+  "name": "aiaagentmcp",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "install-playwright-browsers": "npx playwright install"
+  },
+  "devDependencies": {
+    "@playwright/mcp": "^0.0.76",
+    "@playwright/test": "^1.44.0"
+  }
+}
